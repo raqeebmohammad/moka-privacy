@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — MOKA</title>
+  <title>Privacy Policy &amp; Terms of Use — MOKA</title>
   <style>
     :root {
       --wine: #7B233D;
@@ -14,6 +14,12 @@
       --ink: #221A1D;
       --muted: #5F5357;
       --border: #E8E0DC;
+      --warn-bg: #FFF7ED;
+      --warn-border: #FED7AA;
+      --warn-ink: #7C2D12;
+      --shield-bg: #FEF2F2;
+      --shield-border: #FECACA;
+      --shield-ink: #7F1D1D;
     }
     * { box-sizing: border-box; }
     body {
@@ -26,7 +32,7 @@
     header {
       background: linear-gradient(180deg, var(--wine), var(--wine-deep));
       color: #fff;
-      padding: 40px 20px 36px;
+      padding: 40px 20px 38px;
       text-align: center;
     }
     header .eyebrow {
@@ -37,18 +43,26 @@
       text-transform: uppercase;
       margin-bottom: 8px;
     }
-    header h1 {
-      margin: 0;
-      font-size: 30px;
-      font-weight: 800;
+    header h1 { margin: 0; font-size: 28px; font-weight: 800; }
+    header p { margin: 8px 0 0; opacity: 0.9; font-size: 14px; }
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
     }
-    header p {
-      margin: 8px 0 0;
-      opacity: 0.88;
-      font-size: 14px;
+    nav.toc a {
+      background: #F4EFEA;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      text-decoration: none;
+      color: var(--wine);
+      font-weight: 600;
     }
     main {
-      max-width: 760px;
+      max-width: 820px;
       margin: -18px auto 48px;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -58,21 +72,38 @@
     }
     h2 {
       color: var(--wine);
-      font-size: 18px;
-      margin-top: 26px;
+      font-size: 19px;
+      margin-top: 30px;
       margin-bottom: 10px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 6px;
     }
+    h3 { font-size: 15px; margin-top: 16px; margin-bottom: 6px; color: var(--ink); }
     ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
+    li { margin-bottom: 7px; }
     .meta {
       font-size: 13px;
       color: var(--muted);
       background: #F4EFEA;
       border-radius: 10px;
       padding: 12px 14px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
+    }
+    .callout {
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    .callout.warn {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-ink);
+    }
+    .callout.shield {
+      background: var(--shield-bg);
+      border: 2px solid var(--shield-border);
+      color: var(--shield-ink);
     }
     a { color: var(--wine); font-weight: 600; }
     footer {
@@ -85,63 +116,222 @@
 </head>
 <body>
   <header>
-    <div class="eyebrow">MOKA • Grand Halls &amp; Royal Feasts</div>
-    <h1>Privacy Policy</h1>
-    <p>Package: com.functionhub.app</p>
+    <div class="eyebrow">MOKA &bull; Grand Halls &amp; Royal Feasts</div>
+    <h1>Privacy Policy, Terms of Use &amp; Legal Disclaimers</h1>
+    <p>Application: MOKA (<code>com.functionhub.app</code>) &bull; Compliant with DPDP Act, 2023</p>
   </header>
 
   <main>
     <div class="meta">
-      <strong>Effective Date:</strong> December 26, 2026<br />
-      <strong>App Name:</strong> MOKA (<code>com.functionhub.app</code>)
+      <strong>Effective Date:</strong> December 26, 2026 &middot; <strong>Last Updated:</strong> December 26, 2026<br />
+      <strong>App Name &amp; Package:</strong> MOKA (<code>com.functionhub.app</code>)<br />
+      <strong>Platform Jurisdiction:</strong> Hyderabad, Telangana, India<br />
+      <strong>Grievance Officer &amp; Support:</strong> <a href="mailto:raqeebjunaid5@gmail.com">raqeebjunaid5@gmail.com</a>
     </div>
 
+    <nav class="toc">
+      <a href="#privacy">Part A: Privacy Policy (DPDP Act)</a>
+      <a href="#terms">Part B: Terms of Use &amp; Liability Shield</a>
+      <a href="#payments">Part C: Payments, Refunds &amp; GST</a>
+      <a href="#deletion">Data Deletion</a>
+      <a href="#grievance">Grievance Officer</a>
+    </nav>
+
     <p>
-      MOKA operates a venue and catering booking marketplace connecting Event Customers with
-      Function Hall Hosts and Catering Partners. This policy explains what information we collect,
-      how we use it, and how you can request deletion of your data.
+      By downloading, registering on, accessing, or using the <strong>MOKA</strong> mobile application
+      or related services (&ldquo;Platform&rdquo;), you acknowledge that you are at least
+      <strong>18 years of age</strong> and unconditionally agree to be bound by both this
+      <strong>Privacy Policy</strong> and <strong>Terms of Use</strong>. If you do not agree, do not
+      create an account or use the Platform.
     </p>
 
-    <h2>1. Information We Collect</h2>
+    <h2 id="privacy">Part A &mdash; Privacy Policy (DPDP Act, 2023 &amp; Rules, 2025)</h2>
+
+    <h3>1. Information We Collect</h3>
     <ul>
-      <li><strong>Account &amp; Contact Info:</strong> Name, phone number, email address, city, and optional business name provided when creating an account or listing.</li>
-      <li><strong>Booking Details:</strong> Event dates, time slots, guest counts, selected halls or catering packages, special requests, and payment reference IDs.</li>
-      <li><strong>Listing Photos:</strong> Photos voluntarily selected by hosts and catering partners to showcase their properties or food packages.</li>
+      <li><strong>Account &amp; Profile Information:</strong> Full name, mobile phone number, email address, operating city, selected role (Customer, Venue Host, or Catering Partner), and optional business name provided by you.</li>
+      <li><strong>Booking &amp; Inquiry Metadata:</strong> Event dates, time slots, guest counts, selected venue/catering listings, special requests, booking reference numbers, and payment status/reference IDs (no UPI PIN, CVV, card number, or bank password is ever collected).</li>
+      <li><strong>User-Submitted Listing Photos:</strong> Images voluntarily uploaded by Hosts and Catering Partners to showcase venues or food packages.</li>
+      <li><strong>Device &amp; Technical Diagnostics:</strong> Basic error logs and network request metadata required strictly for app stability, security, and fraud prevention. MOKA does <strong>not</strong> collect the Google Advertising ID (<code>AD_ID</code>), precise background GPS location, contacts list, SMS inbox, or call logs.</li>
     </ul>
 
-    <h2>2. How We Use Information</h2>
+    <div class="callout warn">
+      <strong>Prohibited Sensitive Data (UIDAI / DPDP Compliance):</strong> Do <strong>NOT</strong> upload
+      unmasked Aadhaar cards, PAN cards, passports, biometric records, bank statements, or card/UPI
+      PIN details to MOKA listings, booking notes, or image slots.
+    </div>
+
+    <h3>2. Purposes &amp; Lawful Basis (DPDP Sec. 4 &amp; 6)</h3>
     <ul>
-      <li>To display function halls and catering services to customers.</li>
-      <li>To create, confirm, manage, and calculate transparent GST and escrow breakdowns for bookings.</li>
-      <li>To let customers and hosts coordinate directly via phone dialer or maps intents.</li>
-      <li>To improve app reliability, security, and customer support.</li>
+      <li>Creating and managing your account and active role (Customer, Venue Host, or Catering Partner).</li>
+      <li>Displaying venue and catering listings voluntarily published by hosts and partners.</li>
+      <li>Facilitating booking inquiries, availability checks, and direct user-to-host coordination (via Android Phone Dialer or Google Maps intents triggered by you).</li>
+      <li>Complying with legal obligations, preventing abuse/fraud, and responding to customer support or grievance requests.</li>
+      <li>MOKA does <strong>not</strong> sell, rent, trade, or share personal data with advertisers or data brokers and displays <strong>zero third-party ads</strong>.</li>
     </ul>
 
-    <h2>3. Data Storage &amp; Security</h2>
+    <h3>3. Third-Party Processors &amp; Cross-Border Data Storage</h3>
     <ul>
-      <li>Data is transmitted over encrypted HTTPS/TLS connections and stored in secure cloud infrastructure (Supabase PostgreSQL and private object storage) with Row-Level Security restricting access to authorized account participants.</li>
-      <li>MOKA does <strong>not</strong> sell your personal information to third parties or display third-party advertising.</li>
-      <li>MOKA does <strong>not</strong> collect or use Google Advertising ID (<code>AD_ID</code>).</li>
+      <li><strong>Supabase</strong> (supabase.com &mdash; <em>Mumbai, India / ap-south-1</em>): Cloud PostgreSQL database with Row-Level Security (RLS) and HTTPS/TLS encryption.</li>
+      <li><strong>Backblaze B2 Cloud Storage</strong> (backblaze.com &mdash; <em>EU Central region</em>): Private, access-controlled object storage for voluntarily uploaded listing photos.</li>
+      <li>By using MOKA, you provide informed consent to the processing and storage of applicable data across India and EU Central infrastructure under encrypted TLS transport. Each provider operates under its own security and privacy policies.</li>
+      <li><strong>On-Device Processing:</strong> Listing photos are resized/compressed locally on your device prior to upload; EXIF metadata is stripped during processing.</li>
     </ul>
 
-    <h2>4. Payments</h2>
-    <ul>
-      <li>Advance token and balance payments are handed off via standard UPI intents to your chosen UPI app (Google Pay, PhonePe, Paytm, BHIM).</li>
-      <li>MOKA does not collect or store your UPI PIN, card number, or bank password.</li>
-    </ul>
-
-    <h2>5. Data Retention &amp; Deletion Requests</h2>
+    <h3>4. Data Fiduciary &amp; Processor Roles</h3>
     <p>
-      You may request deletion of your account and associated personal data at any time by emailing
-      <a href="mailto:raqeebjunaid5@gmail.com">raqeebjunaid5@gmail.com</a>.
-      Requests are processed within 30 days, except where retention is required by law or active booking records.
+      For account registration data collected directly by MOKA, MOKA acts as the Data Fiduciary.
+      Where a <strong>Venue Host</strong> or <strong>Catering Partner</strong> receives or independently
+      records a Customer&rsquo;s name, phone number, email, or event details to fulfill a booking, that
+      Host or Partner acts as an independent <strong>Data Fiduciary</strong> and is solely responsible
+      for lawful handling, consent, security, and deletion under the DPDP Act, 2023.
     </p>
 
-    <h2>6. Contact Us</h2>
+    <h3>5. Your Rights Under Indian Law (DPDP Act, 2023)</h3>
+    <ul>
+      <li><strong>Right to Access:</strong> Request a summary of personal data processed about your account.</li>
+      <li><strong>Right to Correction &amp; Updating:</strong> Update inaccurate or incomplete account information.</li>
+      <li><strong>Right to Erasure:</strong> Permanently delete your account and personal data (see Section 6 below).</li>
+      <li><strong>Right to Withdraw Consent:</strong> Withdraw consent at any time by deleting your account or emailing our Grievance Officer. Withdrawal stops future access to the Platform.</li>
+      <li><strong>Right to Grievance Redressal:</strong> File a complaint with our Grievance Officer (contact below). We acknowledge and respond within <strong>30 days</strong>.</li>
+      <li><strong>Right to Nominate:</strong> Nominate another individual to exercise your data rights in the event of death or incapacity.</li>
+    </ul>
+
+    <h3 id="deletion">6. Data Retention &amp; Account Deletion</h3>
     <p>
-      For privacy questions, support, or data deletion requests, contact us at
-      <a href="mailto:raqeebjunaid5@gmail.com">raqeebjunaid5@gmail.com</a>.
+      You can delete your account directly <strong>inside the MOKA app</strong> via
+      <strong>Profile &rarr; Delete My Account</strong> (which immediately removes your local account
+      profile, favorites, and session from your device). For permanent deletion of any cloud records
+      or listings associated with your phone/email, email
+      <a href="mailto:raqeebjunaid5@gmail.com?subject=MOKA%20Account%20%26%20Data%20Deletion%20Request">raqeebjunaid5@gmail.com</a>
+      with the subject &ldquo;MOKA Account Deletion Request.&rdquo; Valid requests are processed within
+      <strong>30 days</strong>, except where retention is mandated by applicable law, tax records, or
+      active legal disputes.
     </p>
+
+    <h3>7. Security &amp; No Absolute Guarantee Disclaimer</h3>
+    <p>
+      We use commercially reasonable safeguards (HTTPS/TLS encryption, Row-Level Security, private
+      object storage, no client-side secret keys, and <code>allowBackup=&quot;false&quot;</code> on
+      Android). However, no electronic transmission or storage system is 100% impenetrable. To the
+      maximum extent permitted by law, MOKA shall not be liable for unauthorized access, cyberattacks,
+      third-party cloud outages, or data loss occurring despite reasonable safeguards.
+    </p>
+
+    <h3>8. Children&rsquo;s Privacy (18+ Only)</h3>
+    <p>
+      MOKA is strictly intended for adults aged <strong>18 years and older</strong>. We do not knowingly
+      collect personal data from minors. Any account found to belong to a minor will be deleted upon notice.
+    </p>
+
+    <h2 id="terms">Part B &mdash; Terms of Use &amp; Marketplace Liability Shield</h2>
+
+    <h3>9. Technology Intermediary Status (No Party to Bookings)</h3>
+    <p>
+      MOKA operates strictly as a <strong>neutral technology intermediary and discovery/coordination
+      platform</strong> under the Information Technology Act, 2000 (India) and applicable Intermediary
+      Guidelines. MOKA is <strong>NOT</strong> a function hall owner, banquet operator, catering company,
+      food business operator (FSSAI), event planner, broker, insurer, bank, payment aggregator, or
+      escrow agent. Any booking, contract, food service, or payment arrangement exists <strong>solely
+      between the Event Customer and the independent Host / Catering Partner</strong>.
+    </p>
+
+    <h3>10. Self-Declared Listings &amp; No Verification Guarantee</h3>
+    <p>
+      Listing details, prices, capacities, availability, photographs, dietary tags (e.g., Pure Veg,
+      Halal, Jain-friendly), ratings, and compliance claims are provided/declared directly by Hosts
+      and Catering Partners. Unless expressly confirmed in writing, MOKA does <strong>not</strong>
+      physically inspect venues, verify ownership deeds, audit kitchens, validate FSSAI/Halal/fire-safety
+      certificates, or guarantee uninterrupted slot availability. Customers are solely responsible for
+      performing independent physical inspection and due diligence before making any booking or payment.
+    </p>
+
+    <h3>11. Host &amp; Catering Partner Legal Responsibilities</h3>
+    <ul>
+      <li><strong>Licenses &amp; Safety:</strong> Hosts and Caterers are solely responsible for holding valid property ownership/lease rights, municipal/police/loudspeaker permits, fire-safety NOCs, FSSAI food-safety licenses, hygiene standards, and required insurance.</li>
+      <li><strong>GST &amp; Taxes:</strong> The GST/payout estimates shown in the app are <strong>illustrative calculators only</strong>. Hosts and Catering Partners are solely responsible for determining applicable GST rates, issuing compliant tax invoices, collecting taxes, and filing returns with tax authorities.</li>
+      <li><strong>Photos &amp; IP Warranty:</strong> By uploading images, text, or menus, Hosts represent that they own all rights or valid licenses to that content and grant MOKA a non-exclusive, royalty-free license to display it on the Platform. Infringing content will be removed upon written notice to <a href="mailto:raqeebjunaid5@gmail.com">raqeebjunaid5@gmail.com</a>.</li>
+    </ul>
+
+    <h3 id="payments">12. Payments, Deposits, Cancellations &amp; Refunds</h3>
+    <div class="callout warn">
+      <strong>No Regulated Escrow Custody:</strong> MOKA does <strong>not</strong> operate an
+      RBI-regulated escrow account, wallet, or licensed Payment Aggregator unless and until a licensed
+      third-party payment gateway is explicitly integrated and disclosed. Payment status entries and
+      UPI intent handoffs are coordination records only.
+    </div>
+    <ul>
+      <li><strong>No Unverified Transfers:</strong> Never transfer funds to unverified or placeholder UPI IDs. Always confirm payee identity directly with the Venue Host or Catering Partner before paying any advance or balance.</li>
+      <li><strong>Refunds &amp; Cancellations:</strong> Any cancellation, rescheduling, security deposit return, or refund is strictly governed by the direct agreement between Customer and Host/Caterer (and the settlement rules of any integrated payment gateway). MOKA does not guarantee or underwrite refunds out of its own funds.</li>
+    </ul>
+
+    <div class="callout shield">
+      <h3 style="margin-top:0;color:#7F1D1D;">13. Disclaimer of Warranties, Limitation of Liability &amp; Indemnification</h3>
+      <p>
+        <strong>13.1 &ldquo;AS IS&rdquo; Basis:</strong> The Platform is provided strictly on an
+        &ldquo;AS IS&rdquo; and &ldquo;AS AVAILABLE&rdquo; basis without warranties of any kind,
+        express, implied, or statutory, including merchantability, fitness for a particular purpose,
+        accuracy, availability, or non-infringement.
+      </p>
+      <p>
+        <strong>13.2 Exclusion of Damages:</strong> To the maximum extent permitted by law, MOKA, its
+        founders, developers, affiliates, and operators shall <strong>NOT</strong> be liable for any
+        direct, indirect, incidental, special, consequential, exemplary, or punitive damages&mdash;including
+        but not limited to wedding/event disruptions, double-bookings, cancellations, food poisoning or
+        allergies, bodily injury, property damage, theft, fraud by third parties, loss of revenue, data
+        loss, or emotional distress.
+      </p>
+      <p>
+        <strong>13.3 Force Majeure:</strong> MOKA is not liable for delays, cancellations, or failures
+        caused by natural disasters, extreme weather, pandemics, curfews, strikes, government orders,
+        telecom/internet failures, or cloud-provider outages.
+      </p>
+      <p>
+        <strong>13.4 Maximum Liability Cap:</strong> Notwithstanding anything to the contrary, MOKA&rsquo;s
+        total cumulative liability for all claims arising out of or relating to the Platform shall never
+        exceed the amount of platform fees actually paid directly to MOKA by the claimant in the
+        <strong>twelve (12) months</strong> immediately preceding the claim, or <strong>INR 1,000
+        (Rupees One Thousand)</strong>, whichever is lower.
+      </p>
+      <p style="margin-bottom:0;">
+        <strong>13.5 Indemnification:</strong> You agree to indemnify, defend, and hold harmless MOKA,
+        its founders, operators, and affiliates from any claims, demands, regulatory fines, penalties,
+        losses, damages, and legal fees arising from: (a) your use of the Platform; (b) any event, food
+        service, property condition, or dispute with another user; (c) breach of these Terms or applicable
+        law (including GST, FSSAI, DPDP, or copyright laws); or (d) any content or data you upload.
+      </p>
+    </div>
+
+    <h3>14. Acceptable Use, Suspension &amp; Termination</h3>
+    <p>
+      You must not submit false listings, impersonate others, scrape the Platform, abuse other users,
+      or attempt unauthorized access. MOKA reserves the right, at its sole discretion and without prior
+      notice, to edit/remove listings or suspend/terminate any account for suspected fraud, policy
+      violations, legal risk, or maintenance.
+    </p>
+
+    <h3>15. Governing Law &amp; Exclusive Jurisdiction</h3>
+    <p>
+      These terms and any disputes arising out of or relating to MOKA shall be governed exclusively by
+      the laws of <strong>India</strong>, and subject to the <strong>exclusive jurisdiction of the
+      competent courts in Hyderabad, Telangana, India</strong>.
+    </p>
+
+    <h3>16. Changes to This Policy &amp; Terms</h3>
+    <p>
+      We may revise this document at any time by posting an updated version on this URL with a revised
+      &ldquo;Last Updated&rdquo; date. Continued use of the Platform constitutes acceptance of the
+      revised document.
+    </p>
+
+    <h2 id="grievance">Grievance Redressal Officer &amp; Contact</h2>
+    <div class="meta" style="margin-bottom:0;">
+      <strong>Designation:</strong> Grievance Redressal Officer, MOKA<br />
+      <strong>Email:</strong> <a href="mailto:raqeebjunaid5@gmail.com">raqeebjunaid5@gmail.com</a><br />
+      <strong>Response SLA:</strong> Acknowledgment within 72 hours; resolution within 30 days<br />
+      <strong>Jurisdiction:</strong> Hyderabad, Telangana, India<br />
+      <strong>App Package:</strong> <code>com.functionhub.app</code>
+    </div>
   </main>
 
   <footer>
